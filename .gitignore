@@ -1,0 +1,8 @@
+# Temporary files
+*.tmp
+
+# Log files
+*.log
+
+# VS Code settings
+.vscode/
